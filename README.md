@@ -43,9 +43,18 @@ The project consists of the following tables:
 
 The repository includes sample query outputs demonstrating:
 
-* Active members based on borrowing activity
-* Book distribution among members
-* Genre-wise popularity of books
+### Active Members (Borrowed more than 1 book)
+
+![Active Members](output1.png)
+
+### Books Borrowed per Member
+
+![Books per Member](output2.png)
+
+### Genre-wise Book Distribution
+
+![Genre Distribution](output3.png)
+
 
 ## Tools Used
 
